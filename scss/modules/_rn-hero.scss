@@ -160,6 +160,19 @@
   .btn-item {
     align-self: flex-start;
     min-width: auto;
+    @include lg-up {
+      gap: 0.6rem;
+    }
+    span {
+      font-size: 1.2rem;
+      font-weight: 400;
+      font-style: italic;
+      color: #fef9ef;
+      text-transform: uppercase;
+      @include lg-up {
+        font-size: 1.6rem;
+      }
+    }
   }
 
   .btn--hero {

@@ -7,6 +7,12 @@
 
   .btns-wrp {
     justify-content: flex-start;
+    .btn-item {
+      span{
+        color: #fff5eb;
+      }
+    }
+   
   }
 
   &__grid {
